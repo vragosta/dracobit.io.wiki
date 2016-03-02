@@ -1,3 +1,3 @@
 Welcome to the dracobit.io wiki!
 
-![](file:///Users/Frankie/Desktop/eyNgj0_K.jpg)
+![](> /Users/Frankie/Desktop/eyNgj0_K.jpg)
