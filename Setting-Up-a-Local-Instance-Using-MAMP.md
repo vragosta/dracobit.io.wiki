@@ -10,6 +10,9 @@
 
 5. Now we must generate a database dump of the database we are looking to replicate. If you don't have immediate access to the .sql file, use this command to generate it: `/Applications/MAMP/Library/bin/mysqldump -u root -proot sc_me > ~/Desktop/sc_me.sql` (**Change accordingly**)
 
+  **Getting .sql Files from Vagrant**
+  `mysqldump -u root [database name] > ~/var/www/html/database.sql`
+
 6. Once we get our hands on a database dump, we need to import it in our newly created database. In phpMyAdmin, find the import tab on the top. If the .sql file is small enough, simply "Choose File" and "Go". If it is too large, use this command to import: `/Applications/MAMP/Library/bin/mysql -u root -proot sc_me < ~/Desktop/scme_new.sql` (**Change accordingly**)
 
 7. If imported successfully, you should see the database populate on the right panel. You are almost there! This step is crucial. It is time to configure the wp-config.php file to match with your database. Add the following 2 lines to the top of the file (with YOUR IP Address):
