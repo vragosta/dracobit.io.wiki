@@ -10,7 +10,7 @@
 
 5. Now we must generate a database dump of the database we are looking to replicate. If you don't have immediate access to the .sql file, use this command to generate it: `/Applications/MAMP/Library/bin/mysqldump -u root -proot sc_me > ~/Desktop/sc_me.sql` (**Change accordingly**)
 
-  **Getting .sql Files from Vagrant**  
+  **Getting .sql files from Vagrant**  
 
   `mysqldump -u root [database name] > ~/var/www/html/database.sql`
 
