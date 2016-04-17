@@ -11,3 +11,13 @@
 ## Connecting via the AWS Console
 
 1. Go to this url `https://352729583967.signin.aws.amazon.com/console` and login with your aws credentials.
+
+## Connecting via FileZilla
+
+1. Open Site Manager.
+2. Create a **New Site** with the following credentials:
+ * Hostname: ec2-52-27-14-187.us-west-2.compute.amazonaws.com
+ * Protocol: SFTP - SSH File Transfer Protocol
+ * Logon Type: Normal
+ * Username: SSH Username
+ * Password: Empty
