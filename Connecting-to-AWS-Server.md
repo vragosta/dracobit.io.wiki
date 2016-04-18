@@ -20,4 +20,4 @@
  * Protocol: SFTP - SSH File Transfer Protocol
  * Logon Type: Normal
  * Username: SSH Username ( Inquire within )
- * Password: Empty
+ * Password: None
