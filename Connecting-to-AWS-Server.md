@@ -19,5 +19,5 @@
  * Hostname: ec2-52-27-14-187.us-west-2.compute.amazonaws.com
  * Protocol: SFTP - SSH File Transfer Protocol
  * Logon Type: Normal
- * Username: SSH Username
+ * Username: SSH Username ( Inquire within )
  * Password: Empty
