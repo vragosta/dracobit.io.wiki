@@ -10,7 +10,9 @@
 
 ## Connecting via the AWS Console
 
-1. Go to this url `https://352729583967.signin.aws.amazon.com/console` and login with your aws credentials.
+1. Go to this url `https://352729583967.signin.aws.amazon.com/console`.
+2. Login with your AWS credentials.
+*Add how to get to file manager here*
 
 ## Connecting via FileZilla
 
@@ -25,3 +27,6 @@
  * Click **FileZilla->Settings**
  * Under **Connection** Click **SFTP**
  * Click **Add Keyfile** and select the appropriate keyfile.
+4. Click **..** until you hit the **root** directory ( / ).
+5. Click through the following to get to the wordpress files:
+ * `/var/www/html`
