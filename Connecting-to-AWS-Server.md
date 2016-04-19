@@ -5,7 +5,7 @@
 3. Add keyfile to the newly created directory.
 4. Change the permission of the keyfile from inside the directory.
  * `chmod 400 vragostakey.pem`
-5. SSH into the server with keyfile as parameter.
+5. SSH into the server with keyfile as a case-insensitive [-i] parameter.
  * `ssh -i "vragostakey.pem" vragosta@ec2-52-27-14-187.us-west-2.compute.amazonaws.com`
 
 ## Connecting via the AWS Console
