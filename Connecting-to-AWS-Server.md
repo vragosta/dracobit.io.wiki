@@ -7,13 +7,13 @@
  * `chmod 400 vragostakey.pem`
 5. SSH into the server with keyfile as a case-insensitive [-i] parameter.
  * `ssh -i "vragostakey.pem" vragosta@ec2-52-27-14-187.us-west-2.compute.amazonaws.com`
-6. Enter the command `../../var/www/html` to get to the wordpress files.
+6. Enter the command `cd ../../var/www/html` to get to the wordpress files.
 
 ## Connecting via the AWS Console
 
 1. Go to this url `https://352729583967.signin.aws.amazon.com/console`.
 2. Login with your AWS credentials.
-3. *Add how to get to file manager here*
+3. *Add how to get to file manager here* -Vin
 
 ## Connecting via FileZilla
 
