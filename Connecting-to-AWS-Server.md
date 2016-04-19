@@ -24,4 +24,4 @@
 3. Add the keyfile to the configuration:
  * Click **FileZilla->Settings**
  * Under **Connection** Click **SFTP**
- * Click **Add Keyfile* and select the appropriate keyfile.
+ * Click **Add Keyfile** and select the appropriate keyfile.
