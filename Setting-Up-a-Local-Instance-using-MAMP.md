@@ -22,3 +22,8 @@
 * `define('WP_HOME', 'http://192.168.1.3:8888');` 
 
 Change the DB_NAME, USER, and PASSWORD accordingly and update [WordPress Authentication Keys and Salts](https://api.wordpress.org/secret-key/1.1/salt/). Enter the SITEURL into your browser and you should see your local instance successfully populate. 
+
+
+***
+
+[How to Add an Admin User to the WordPress Database via MySQL](http://www.wpbeginner.com/wp-tutorials/how-to-add-an-admin-user-to-the-wordpress-database-via-mysql/)
