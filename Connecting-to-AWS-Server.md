@@ -27,6 +27,6 @@
  * Click **FileZilla->Settings**
  * Under **Connection** Click **SFTP**
  * Click **Add Keyfile** and select the appropriate keyfile.
-4. Click **..** until you hit the **root** directory ( / ).
+4. Click '**..**' until you hit the **root** directory ( / ).
 5. Click through the following to get to the wordpress files:
  * `/var/www/html`
