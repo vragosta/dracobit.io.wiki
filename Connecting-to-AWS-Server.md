@@ -7,6 +7,7 @@
  * `chmod 400 vragostakey.pem`
 5. SSH into the server with keyfile as a case-insensitive [-i] parameter.
  * `ssh -i "vragostakey.pem" vragosta@ec2-52-27-14-187.us-west-2.compute.amazonaws.com`
+6. Navigate to `../../var/www/html`.
 
 ## Connecting via the AWS Console
 
