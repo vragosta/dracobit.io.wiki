@@ -54,18 +54,18 @@ TODO
 1. It only takes one simple command to delete a database in MySQL, but BEWARE; dropping a database can not be undone! The command is as follows:
  * `DROP DATABASE [database];`
 2. If a database of the same name already exists, then you’ll receive this error:
- * `ERROR 1008 (HY000): Can't drop database 'tutorial_database'; database doesn't exist`
+ * `ERROR 1008 (HY000): Can't drop database '[database]'; database doesn't exist`
 3. To avoid seeing this error, enter the following command:
- * `DROP DATABASE IF EXISTS tutorial_database;`
+ * `DROP DATABASE IF EXISTS [database];`
 
 ## Backup a mySQL Database
 1. Create the dump and send the output into a file, like so:
- * `mysqldump [database_name] > [database_name].sql`
+ * `mysqldump [database] > [database].sql`
 2. **Multiple** databases can be backed up at the same time:
- * `mysqldump --databases [database_one] [database_two] > [two_databases].sql`
+ * `mysqldump --databases [database] [database] > [databases].sql`
 3. Back up **all** of the databases on a server:
  * `mysqldump --all-databases > [all_databases].sql`
 4. Since the dump files are just SQL commands, you can restore the database backup by telling mysql to run the commands in it and put the data into the proper database.
- * `mysql database_name < database_name.sql`
+ * `mysql [database] < [database].sql`
 5. If you are trying to restore a single database from dump of all the databases, you have to let mysql know like this:
- * `mysql --one-database [database_name] < all_databases.sql`
+ * `mysql --one-database [database] < [all_databases].sql`
