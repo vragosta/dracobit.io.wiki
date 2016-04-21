@@ -22,7 +22,8 @@
  **Example#1:** To grant CREATE permissions for all databases * and all tables * to the user we created in the previous tutorial, testuser , use the following command:
  * `GRANT CREATE ON *.* TO 'testuser'@'localhost';`  
 
- Using an asterisk (*) in the place of the database or table is a completely valid option, and implies all databases or all tables.  
+ Using an asterisk (*) in the place of the database or table is a completely valid option, and implies all databases or all tables. 
+ 
  **Example#2:** To grant testuser the ability to drop tables in the specific database, tutorial_database , use the DROP permission:
  * `GRANT DROP ON tutorial_database.* TO 'testuser'@'localhost';`
 3. When finished making your permission changes, it’s good practice to reload all the privileges with the flush command:
