@@ -32,6 +32,7 @@ TODO
 
 3. When finished making your permission changes, it’s good practice to reload all the privileges with the flush command:
  * `FLUSH PRIVELEGES;`
+
 4. After you’ve granted permissions to a MySQL user you’ll probably want to double check them. Use the following command to check the grants for testuser:
  * `SHOW GRANTS FOR 'testuser'@'localhost';`
 
