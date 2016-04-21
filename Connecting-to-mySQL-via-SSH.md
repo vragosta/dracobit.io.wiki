@@ -11,7 +11,7 @@ TODO
 
 ## Change a Password for a mySQL server:
 1. First we’ll login to the MySQL server from the command line with the following command:
- * `mysql -u root -ppassword
+ * `mysql -u root -ppassword`
  * `mysql -u root -p`
  * **Note:** This will prompt the password ( *Secure* )
 2. Now switch to the appropriate MySQL database with the following command:
