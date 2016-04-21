@@ -14,7 +14,7 @@ TODO
 1. First we’ll login to the MySQL server from the command line with the following command:
  * `mysql -u root -ppassword`
  * `mysql -u root -p`
- * **Note:** This will prompt the password ( *Secure* )
+ * **Note:** The above command will prompt the password ( *Secure* )
 2. Now switch to the appropriate MySQL database with the following command:
  * `USE mysql;`
 3. Next we’ll update the password for all MySQL users with the name root. Be sure to replace your_new_password with the actual new password:
