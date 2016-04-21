@@ -37,7 +37,7 @@ TODO
  * `SELECT database();`
  * **Note:** The result is *null*, meaning a database is not currently selected.
 2. To select a database for use with subsequent MySQL operations, use the following command:
- * `USE [database]`
+ * `USE [database];`
  * **Note:** That command should yield a result of *Database changed*.
 3. To verify the database has been selected simply issue the following command (which we ran previously):
  * `SELECT database();`
