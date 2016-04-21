@@ -9,6 +9,18 @@ TODO
 ## Connecting via AWS
 TODO
 
+## Change a Password for a mySQL server:
+1. First we’ll login to the MySQL server from the command line with the following command:
+ * `mysql -u root -ppassword
+ * `mysql -u root -p`
+ * **Note:** This will prompt the password ( *Secure* )
+2. Now switch to the appropriate MySQL database with the following command:
+ * `use mysql;`
+3. Next we’ll update the password for all MySQL users with the name root. Be sure to replace your_new_password with the actual new password:
+ * `update user set password=PASSWORD('your_new_password') where User='root';`
+4. Finally, reload the privileges:
+ * `flush privileges;`
+
 ## Display mySQL Database
 1. Run the following command and you will see the list of all databases without logging into your mySQL server:
  * `mysqlshow -u root`
@@ -38,4 +50,9 @@ TODO
  * `CREATE DATABASE IF NOT EXISTS [database];`
 
 ## Delete a mySQL Database
-1. 
+1. It only takes one simple command to delete a database in MySQL, but BEWARE; dropping a database can not be undone! The command is as follows:
+ * `DROP DATABASE [database];`
+2. If a database of the same name already exists, then you’ll receive this error:
+ * `ERROR 1008 (HY000): Can't drop database 'tutorial_database'; database doesn't exist`
+3. To avoid seeing this error, enter the following command:
+ * `DROP DATABASE IF EXISTS tutorial_database;`
