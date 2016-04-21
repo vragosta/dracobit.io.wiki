@@ -25,7 +25,8 @@
  Using an asterisk (*) in the place of the database or table is a completely valid option, and implies all databases or all tables. 
  
  **Example#2:** To grant testuser the ability to drop tables in the specific database, tutorial_database , use the DROP permission:
- * `GRANT DROP ON tutorial_database.* TO 'testuser'@'localhost';`
+ * `GRANT DROP ON tutorial_database.* TO 'testuser'@'localhost';`  
+
 3. When finished making your permission changes, it’s good practice to reload all the privileges with the flush command:
  * `FLUSH PRIVELEGES;`
 4. After you’ve granted permissions to a MySQL user you’ll probably want to double check them. Use the following command to check the grants for testuser:
