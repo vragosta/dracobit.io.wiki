@@ -4,7 +4,10 @@
 2. Viewing a full list of MySQL users, including the host they’re associated with, can be done with the following select statement:
  * `SELECT User,Host FROM mysql.user;`
 
-## Grant Permissions to mySQL User
+## Remove a mySQL User
+TODO
+
+## Grant Permissions for a mySQL User
 1. The basic syntax for granting permissions is as follows:
  * `GRANT permission ON database.table TO 'user'@'localhost';`
 2. Here is a short list of commonly used permissions:
@@ -31,3 +34,6 @@
  * `FLUSH PRIVELEGES;`
 4. After you’ve granted permissions to a MySQL user you’ll probably want to double check them. Use the following command to check the grants for testuser:
  * `SHOW GRANTS FOR 'testuser'@'localhost';`
+
+## Remove Permissions for a mySQL User
+TODO
