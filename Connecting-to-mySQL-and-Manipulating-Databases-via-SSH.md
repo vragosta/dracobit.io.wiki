@@ -1,6 +1,7 @@
 ## Connecting via Vagrant
-1. Connecting and SSH-ing into the server:
+1. First spin up the local instance:
  * `vagrant up`
+2. SSH into the server:
  * `vagrant ssh`
 
 ## Connecting via MAMP
