@@ -16,11 +16,11 @@ TODO
  * `mysql -u root -p`
  * **Note:** This will prompt the password ( *Secure* )
 2. Now switch to the appropriate MySQL database with the following command:
- * `use mysql;`
+ * `USE mysql;`
 3. Next we’ll update the password for all MySQL users with the name root. Be sure to replace your_new_password with the actual new password:
- * `update user set password=PASSWORD('your_new_password') where User='root';`
+ * `UPDATE user SET password=PASSWORD('your_new_password') WHERE User='root';`
 4. Finally, reload the privileges:
- * `flush privileges;`
+ * `FLUSH PRIVILEGES;`
 
 ## Display mySQL Database
 1. Run the following command and you will see the list of all databases without logging into your mySQL server:
@@ -60,7 +60,7 @@ TODO
 
 ## Backup a mySQL Database
 1. Create the dump and send the output into a file, like so:
- * `mysqldump ]database_name] > [database_name].sql`
+ * `mysqldump [database_name] > [database_name].sql`
 2. **Multiple** databases can be backed up at the same time:
  * `mysqldump --databases [database_one] [database_two] > [two_databases].sql`
 3. Back up **all** of the databases on a server:
