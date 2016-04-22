@@ -38,3 +38,5 @@ TODO
 
 ## Remove Permissions for a mySQL User
 TODO
+
+`UPDATEwp_usermetaSETmeta_value='a:1:{s:13:"administrator";b:1;}' WHEREuser_id='100190' ANDmeta_key`='wp_capabilities'`
