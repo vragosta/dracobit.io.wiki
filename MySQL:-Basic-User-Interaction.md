@@ -39,5 +39,5 @@ TODO
 ## Remove Permissions for a mySQL User
 TODO
 
-## Granting A User Admin Privileges for WordPress through mySQL Command
+## Grant User Admin Privileges
 `UPDATEwp_usermetaSETmeta_value='a:1:{s:13:"administrator";b:1;}' WHEREuser_id='100190' ANDmeta_key`='wp_capabilities'`
