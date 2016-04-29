@@ -20,4 +20,5 @@
 16. Change the following lines:  
   `define('DB_NAME', 'database_name_here')` => `define('DB_NAME', 'dracobit')`  
   `define('DB_USER', 'username_here')` => `define('DB_USER', 'root')`  
-  `define('DB_PASSWORD', 'password_here')` => `define('DB_PASSWORD', 'root')`  
+  `define('DB_PASSWORD', 'password_here')` => `define('DB_PASSWORD', 'root')`
+17. Save the file, and the rename it from ***wp-config-sample.php*** to ***wp-config.php***.
