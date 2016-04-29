@@ -5,5 +5,9 @@
 4. Drag the ***wordpress*** folder into the newly created ***localenv*** folder.
 5. Rename the ***wordpress*** folder to ***dracobit.io***.
 6. Open the ***dracobit.io*** folder and rename the ***wp-content*** folder to ***_master***.
-7. We need to create a new wp-content folder with the contents from the dracobit repository. To do so open terminal and navigate to dracobit.io with the command `cd ~/Desktop/localenv/dracobit.io`.
-8. Then run the command `git clone https://github.com/vragosta/dracobit.io.git wp-content`. ( [Dracobit Repository](https://github.com/vragosta/dracobit.io) )
+7. We need to create a new wp-content folder with the contents from the dracobit repository. To do so open terminal and navigate to dracobit.io with the command:  
+  `cd ~/Desktop/localenv/dracobit.io`.
+8. Then run the command: ( Reference: [Dracobit Repository](https://github.com/vragosta/dracobit.io) )  
+  `git clone https://github.com/vragosta/dracobit.io.git wp-content`.
+9. Open ***MAMP***, and click ***Open Webstart Page***.
+10. Click ***Tools***, followed by ***phpMyAdmin***.
