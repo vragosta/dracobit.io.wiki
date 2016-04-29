@@ -11,3 +11,5 @@
   `git clone https://github.com/vragosta/dracobit.io.git wp-content`.
 9. Open ***MAMP***, and click ***Open Webstart Page***.
 10. Click ***Tools***, followed by ***phpMyAdmin***.
+11. On the left hand column of ***phpMyAdmin***, click ***New***.
+12. Create a database called ***dracobit***. ( Do **not** change collation ).
