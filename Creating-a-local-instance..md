@@ -18,6 +18,6 @@
 15. Open the ***wp-config-sample.php*** file in Atom with the command:  
   `atom wp-config-sample.php`
 16. Change the following lines:  
-  `define('DB_NAME', 'dracobit');`
-  `define('DB_USER', 'root');`
-  `define('DB_PASSWORD', 'root');`
+  `define('DB_NAME', 'database_name_here')` => `define('DB_NAME', 'dracobit')`  
+  `define('DB_USER', 'username_here')` => `define('DB_USER', 'root')`  
+  `define('DB_PASSWORD', 'password_here')` => `define('DB_PASSWORD', 'root')`  
