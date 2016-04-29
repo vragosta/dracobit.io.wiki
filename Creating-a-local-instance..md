@@ -15,6 +15,9 @@
 13. Create a database called ***dracobit***. ( Do **not** change collation ).
 14. Open terminal and if you are not already in the ***dracobit.io*** directory, run the command:  
   `cd ~/Desktop/localenv/dracobit.io`.
-15. Open in Atom the ***wp-config-sample.php*** file with the command:  
+15. Open the ***wp-config-sample.php*** file in Atom with the command:  
   `atom wp-config-sample.php`
-16. 
+16. Change the following lines:  
+  `define('DB_NAME', 'dracobit');`
+  `define('DB_USER', 'root');`
+  `define('DB_PASSWORD', 'root');`
