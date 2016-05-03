@@ -22,3 +22,7 @@
   `define('DB_USER', 'username_here')` => `define('DB_USER', 'root')`  
   `define('DB_PASSWORD', 'password_here')` => `define('DB_PASSWORD', 'root')`
 17. Save the file, and the rename it from ***wp-config-sample.php*** to ***wp-config.php***.
+18. Download the [dracobit.sql](https://drive.google.com/file/d/0BzJIUjkO7cOJQ2d3QkxzNlNFdjA/view?usp=sharing) file and put it on your ***Desktop***.
+19. In terminal, run the following command:
+  `/Applications/MAMP/Library/bin/mysql -u root -proot dracobit < ~/Desktop/dracobit.sql`
+20. Confirm the database is now populated by checking ***phpMyAdmin***, and selecting ***dracobit***. For example, you should see tables with the names ***wp_users***, ***wp_posts***, ***wp_******etc.
