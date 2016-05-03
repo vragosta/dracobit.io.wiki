@@ -28,10 +28,12 @@
 20. Confirm the database is now populated by checking ***phpMyAdmin***, and selecting ***dracobit***. For example, you should see tables with the names ***wp_users***, ***wp_posts***, ***wp_******etc.
 21. Back in terminal, run the command:  
   `ifconfig`
-22. Check ***eth0->inet ip address***, and write it down for we will need it in the next step. For example, 192.168.1.**155**.
-23. Reopen the ***wp-config.php*** file and at the top under the **<?php** tag, enter the following information:  
+22. Check ***eth0->inet ip address***, and write it down for we will need it in the next step. For example, 192.168.1.*155*.
+23. Reopen the ***wp-config.php*** file and at the top under the ***<?php*** tag, enter the following information:  
   `define('WP_SITEURL', your_ip_address);`  
   `define('WP_HOME', your_ip_address);`
-21. In ***MAMP***, select the ***preferences*** button and click ***ports***.
-22. Change ***Apache Port*** to ***80***, and ***MySQL Port*** to ***3306*** respectively.
-23. Return to the ***MAMP*** home screen, and select ***start servers*** and await the ***Apache Server*** and ***MySQL Server*** boxes to change to a green color.
+24. In ***MAMP***, select the ***preferences*** button and click ***ports***.
+25. Change ***Apache Port*** to ***80***, and ***MySQL Port*** to ***3306*** respectively.
+26. Return to the ***MAMP*** home screen, and select ***start servers*** and await the ***Apache Server*** and ***MySQL Server*** boxes to change to a green color.
+27. Open a new tab in your browser, and enter your ***ip address***. For example, ***192.168.1.155***.
+28. Congratulations, if completed successfully the dracobit.io homepage should appear!
