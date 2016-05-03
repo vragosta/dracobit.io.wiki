@@ -4,9 +4,9 @@
 2. Obtain keyfile from aws console.
 3. Add keyfile to the newly created directory.
 4. Change the permission of the keyfile from inside the directory.
- * `chmod 400 vragostakey.pem`
+ * `chmod 400 dracobit.pem`
 5. SSH into the server with keyfile as a case-insensitive [-i] parameter.
- * `ssh -i "vragostakey.pem" vragosta@ec2-52-27-14-187.us-west-2.compute.amazonaws.com`
+ * `ssh -i dracobitkey.pem ec2-user@ec2-52-24-236-244.us-west-2.compute.amazonaws.com`
 6. Enter the following command to get to the wordpress files:
  * `cd ../../var/www/html`
 
