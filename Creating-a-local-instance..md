@@ -30,7 +30,7 @@
   `ifconfig`
 22. Check ***eth0->inet ip address***, and write it down for we will need it in the next step. For example, 192.168.1.**155**.
 23. Reopen the ***wp-config.php*** file and at the top under the **<?php** tag, enter the following information:  
-  `define('WP_SITEURL', your_ip_address);  
+  `define('WP_SITEURL', your_ip_address);`  
   `define('WP_HOME', your_ip_address);`
 21. In ***MAMP***, select the ***preferences*** button and click ***ports***.
 22. Change ***Apache Port*** to ***80***, and ***MySQL Port*** to ***3306*** respectively.
