@@ -23,6 +23,15 @@
   `define('DB_PASSWORD', 'password_here')` => `define('DB_PASSWORD', 'root')`
 17. Save the file, and the rename it from ***wp-config-sample.php*** to ***wp-config.php***.
 18. Download the [dracobit.sql](https://drive.google.com/file/d/0BzJIUjkO7cOJQ2d3QkxzNlNFdjA/view?usp=sharing) file and put it on your ***Desktop***.
-19. In terminal, run the following command:
+19. In terminal, run the following command:  
   `/Applications/MAMP/Library/bin/mysql -u root -proot dracobit < ~/Desktop/dracobit.sql`
 20. Confirm the database is now populated by checking ***phpMyAdmin***, and selecting ***dracobit***. For example, you should see tables with the names ***wp_users***, ***wp_posts***, ***wp_******etc.
+21. Back in terminal, run the command:  
+  `ifconfig`
+22. Check ***eth0->inet ip address***, and write it down for we will need it in the next step. For example, 192.168.1.**155**.
+23. Reopen the ***wp-config.php*** file and at the top under the **<?php** tag, enter the following information:  
+  `define('WP_SITEURL', your_ip_address);  
+  `define('WP_HOME', your_ip_address);`
+21. In ***MAMP***, select the ***preferences*** button and click ***ports***.
+22. Change ***Apache Port*** to ***80***, and ***MySQL Port*** to ***3306*** respectively.
+23. Return to the ***MAMP*** home screen, and select ***start servers*** and await the ***Apache Server*** and ***MySQL Server*** boxes to change to a green color.
