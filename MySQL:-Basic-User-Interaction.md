@@ -40,4 +40,4 @@ TODO
 TODO
 
 ## Grant User Admin Privileges
-`UPDATE wp_usermeta SET meta_value='a:1:{s:13:"administrator";b:1;}' WHERE user_id='[user-id]' AND meta_key`='wp_capabilities'
+```UPDATE wp_usermeta SET meta_value='a:1:{s:13:"administrator";b:1;}' WHERE user_id='[user-id]' AND meta_key`='wp_capabilities'```
