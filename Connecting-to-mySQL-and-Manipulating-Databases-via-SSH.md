@@ -69,3 +69,5 @@ TODO
  * `mysql [database] < [database].sql`
 5. If you are trying to restore a single database from dump of all the databases, you have to let mysql know like this:
  * `mysql --one-database [database] < [all_databases].sql`
+
+`set global max_allowed_packet=64*1024*1024;`
